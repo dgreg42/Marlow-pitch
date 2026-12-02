@@ -1,4 +1,4 @@
-# Marlow investor overview, deployable
+# Marlow investor overview (deployable)
 
 **Live at https://marlowathletic.netlify.app/** (repo `dgreg42/Marlow-pitch`, branch `main`, publish directory a single dot).
 Double click `ship.cmd` at the kit root to tidy the assets and push; Netlify rebuilds itself.
@@ -10,7 +10,7 @@ A static page. No build step, nothing to install. `index.html` plus `assets/`.
 Built from `strategy/reference/SITE.html` in this kit. **Edit the source there, not here**, then
 rebuild this folder, or the two drift apart and the next kit pass overwrites your edit.
 
-## Tonight, no GitHub needed
+## Tonight with no GitHub needed
 
 Netlify takes a folder by drag and drop and it is live in under a minute.
 
